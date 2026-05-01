@@ -2,80 +2,159 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Novedades isabel</title>
+  <title>Novedades Isabel</title>
 
   <style>
     body {
-      font-family: Arial;
       margin: 0;
-      padding: 0;
-      text-align: center;
+      font-family: Arial, sans-serif;
       background: #f5f5f5;
+      color: #222;
     }
 
     header {
-      background: #ff4d6d;
+      background: #ff69b4;
       color: white;
-      padding: 20px;
+      text-align: center;
+      padding: 40px 20px;
     }
 
-    section {
-      padding: 20px;
+    header h1 {
+      font-size: 50px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 20px;
+    }
+
+    .inicio {
+      text-align: center;
+      padding: 40px 20px;
+      background: white;
+    }
+
+    .inicio h2 {
+      font-size: 35px;
+    }
+
+    .boton {
+      background: #25D366;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 10px;
+      display: inline-block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .productos {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .contenedor-productos {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
     }
 
     .producto {
       background: white;
-      margin: 10px auto;
-      padding: 15px;
-      width: 90%;
-      max-width: 300px;
-      border-radius: 10px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px #ccc;
     }
 
-    a.boton {
-      display: inline-block;
-      background: green;
-      color: white;
-      padding: 10px 20px;
-      text-decoration: none;
+    .producto img {
+      width: 100%;
       border-radius: 10px;
-      margin-top: 10px;
+    }
+
+    .sobre, .contacto {
+      background: white;
+      margin: 30px;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
     }
   </style>
 </head>
 
 <body>
 
-<header>
-  <h1>Novedades Isabel</h1>
-  <p>Regalos, accesorios y más</p>
-</header>
+  <header>
+    <h1>Novedades Isabel 🛍️</h1>
+    <p>Lo mejor en novedades, accesorios y más</p>
+  </header>
 
-<section>
-  <h2>Productos</h2>
+  <section class="inicio">
+    <h2>Encuentra lo que necesitas al mejor precio</h2>
+    <p>Productos bonitos, útiles y accesibles para todos.</p>
+    <a class="boton" href="#productos">Ver productos</a>
+  </section>
+
+  <section class="productos" id="productos">
+    <h2>Productos</h2>
+
+    <div class="contenedor-productos">
+
+      <div class="producto">
+        <img src="https://via.placeholder.com/250" alt="Producto">
+        <h3>Labiales</h3>
+        <p>Precio: $50 MXN</p>
+        <a class="boton" href="https://wa.me/529971107295" target="_blank">Comprar por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="https://via.placeholder.com/250" alt="Producto">
+        <h3>Mochilas</h3>
+        <p>Precio: $250 MXN</p>
+        <a class="boton" href="https://wa.me/529971107295" target="_blank">Comprar por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="https://via.placeholder.com/250" alt="Producto">
+        <h3>Audífonos</h3>
+        <p>Precio: $120 MXN</p>
+        <a class="boton" href="https://wa.me/529971107295" target="_blank">Comprar por WhatsApp</a>
+      </div>
 <div class="producto">
-  <h3>🎁 Peluche</h3>
-  <p>$120 MXN</p>
-</div>
-  
-  <div class="producto">
-  <h3>🎁 Peluche grande</h3>
-  <p>$120 MXN</p>
-</div>
+        <img src="https://via.placeholder.com/250" alt="Producto">
+        <h3>plasticos</h3>
+        <p>Precio: $120 MXN</p>
+        <a class="boton" href="https://wa.me/529971107295" target="_blank">Comprar por WhatsApp</a>
+      </div>
 
-<div class="producto">
-  <h3>💍 Pulsera</h3>
-  <p>$50 MXN</p>
-</div>
+    </div>
+  </section>
 
-  <h2>Contáctanos</h2>
+  <section class="sobre">
+    <h2>Sobre nosotros</h2>
+    <p>Somos Novedades Isabel, un negocio local dedicado a ofrecer productos de calidad a buen precio. Atendemos con confianza y rapidez.</p>
+  </section>
 
-  <a class="boton" href="https://wa.me/52999XXXXXXX?text=Hola quiero comprar un producto">
-  Comprar por WhatsApp
-</a>
-</section>
+  <section class="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Muna, Yucatán</p>
+    <p>📱 WhatsApp: 997 110 7295</p>
+    <p>⏰ Horario: Lunes a sábado de 8:00 AM a 9:00 PM
+ domigos de 8:00 AM a 5:00 PM</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Novedades Isabel</p>
+  </footer>
 
 </body>
 </html>
